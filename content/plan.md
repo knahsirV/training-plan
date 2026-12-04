@@ -33,4 +33,24 @@
 
 ### Adjustment note (Dec 4, 2026)
 
-Athlete decision: half marathon dropped and the half-marathon block ended early, returning from an overuse injury. Later roadmap phases are unchanged for now. The Sun Dec 6 run is now rest (athlete unavailable).
+Athlete decision: half marathon dropped and the half-marathon block ended early, returning from an overuse injury. The Sun Dec 6 run is now rest (athlete unavailable).
+
+---
+
+## Next: 2027 and NYRR 9+1
+
+Goal: 9 qualifying NYRR races plus 1 volunteer shift in calendar 2027, for guaranteed entry to the 2028 NYC Marathon.
+
+- **Dec 14 – Jan 2027:** 3 runs a week, building gradually to about 12–15mi a week with a long run of 6–7mi. Keep strength; add bike and swim back gently
+- **Feb onward:** a 4th run day only if pain-free
+- **Racing:** most of the nine are easy training runs; pick 2–3 to run hard. Favor 5Ks and 10Ks early
+
+| Date | Event | Notes |
+|---|---|---|
+| Sat Feb 20, 2027 | NYRR BK 5K (Prospect Park) | 9+1 race 1 of 9; easy to steady |
+| March 2027 | NYC Half | Tentative — depends on getting a charity entry |
+| TBD | 9+1 volunteer shift | Book early |
+
+### Adjustment note (Dec 4, 2026 — 9+1)
+
+Athlete decision: joined the 2027 9+1 program and moved the first marathon from fall 2027 to NYC 2028.
