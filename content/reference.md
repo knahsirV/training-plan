@@ -123,12 +123,12 @@ Mobility never substitutes for a strength session.
 
 | Phase | Target | Timing |
 |---|---|---|
-| **Half marathon** | **Sun, Dec 13, 2026 — confirmed** | goal 8:30/mi, run throughout |
 | Rebuild base | Winter 2026–27 | consistency over volume |
-| Swim — learn to swim | starts now, builds through 2027 | one technique session a week during the HM block; a second once pool access holds |
-| Marathon | Fall 2027 | needs a full year of consistent running first |
+| NYRR 9+1 | 9 races + 1 volunteer shift | calendar 2027 |
+| Swim — learn to swim | builds through 2027 | one technique session a week; a second once pool access holds |
 | Olympic triathlon | Spring/summer 2027 | fitness checkpoint, not the main goal that year |
-| First 70.3 | 2028 | bike volume and bricks ramp up |
+| First marathon | NYC Marathon, fall 2028 | entry earned through 2027 9+1 |
+| First 70.3 | 2028 | bike volume and bricks ramp up; timing to be fitted around the marathon |
 | Second 70.3 | 2029 | long-course pacing and nutrition |
 | **Full Ironman** | **Target Sept–Oct 2030** | leaves a safety margin before the target cutoff |
 
