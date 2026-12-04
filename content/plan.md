@@ -26,11 +26,11 @@
 |---|---|
 | Fri Dec 4 | Easy run — done: 4.25mi, 11:08/mi, average HR 157 |
 | Sat Dec 5 | Rest |
-| Sun Dec 6 | Easy run 3mi |
+| Sun Dec 6 | Rest |
 | Tue Dec 8 | Easy run 3mi |
 | Fri Dec 11 | Easy run 3mi |
 | Sun Dec 13 | Easy run 3.5mi |
 
 ### Adjustment note (Dec 4, 2026)
 
-Athlete decision: half marathon dropped and the half-marathon block ended early, returning from an overuse injury. Later roadmap phases are unchanged for now.
+Athlete decision: half marathon dropped and the half-marathon block ended early, returning from an overuse injury. Later roadmap phases are unchanged for now. The Sun Dec 6 run is now rest (athlete unavailable).
