@@ -204,7 +204,7 @@ mile). Heart rate is the reliable number here.
 - Cable or dumbbell fly — 2 x 8–12
 - Cable lateral raises — 2 x 10–12
 - Preacher or dumbbell curl — 2 x 8–12
-- Kettlebell knee-ups — 2 x 12
+- Hanging knee raises — 2 x 12
 - Tibia raises — 2 x 12
 
 **Thursday — Run: Easy** — 30–40min in Z2 (156–165bpm). Genuinely easy: expect roughly 10:30–11:30/mi at this heart rate (Sep 25: 10:41 at 159bpm; Oct 19: 11:22 at 156bpm). Optional: finish with 4–6 x 20sec relaxed strides. Not optional: it is one of the four runs that make the weekly volume.
