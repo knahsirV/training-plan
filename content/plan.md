@@ -27,13 +27,18 @@
 | Fri Dec 4 | Easy run — done: 4.25mi, 11:08/mi, average HR 157 |
 | Sat Dec 5 | Rest |
 | Sun Dec 6 | Rest |
-| Tue Dec 8 | Easy run 3mi |
-| Fri Dec 11 | Easy run 3mi |
+| Tue Dec 8 | Easy run 3mi — done: 4.24mi, 9:40/mi, average HR 152 |
+| Thu Dec 10 | Easy run 3mi (moved from Fri Dec 11) |
+| Fri Dec 11 | Strength: Posterior Chain (no run) |
 | Sun Dec 13 | Easy run 3.5mi |
 
 ### Adjustment note (Dec 4, 2026)
 
 Athlete decision: half marathon dropped and the half-marathon block ended early, returning from an overuse injury. The Sun Dec 6 run is now rest (athlete unavailable).
+
+### Adjustment note (Dec 9, 2026)
+
+Athlete decision: the Fri Dec 11 run moves to Thu Dec 10 so Friday is a lift-only day, instead of a run plus a heavy posterior lift. The Thu run is skipped if the arch is sore on waking. Run distances stay at 3mi and 3.5mi.
 
 ---
 
