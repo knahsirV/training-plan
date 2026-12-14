@@ -42,6 +42,12 @@ Athlete decision: the Fri Dec 11 run moves to Thu Dec 10 so Friday is a lift-onl
 
 ---
 
+## Travel week (Dec 14 – Jan 1)
+
+Mon Dec 14 Anterior Chain · Tue Dec 15 easy 3mi + Upper Body (3+ hours apart) · Wed Dec 16 Posterior Chain · Thu Dec 17 travel, rest · Fri Dec 18 easy 3mi (optional) · Dec 19 – Jan 1 off, no gym or running · Jan 2 restart at 3 runs a week, about 3mi each.
+
+---
+
 ## Next: 2027 and NYRR 9+1
 
 Goal: 9 qualifying NYRR races plus 1 volunteer shift in calendar 2027, for guaranteed entry to the 2028 NYC Marathon.
