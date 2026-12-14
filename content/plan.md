@@ -9,7 +9,49 @@
 
 ---
 
-## Current Block: Return to Running (Dec 4 – Dec 13, 2026)
+## Current Block: Travel Week (Dec 14 – Jan 1)
+
+Mon Dec 14 Anterior Chain · Tue Dec 15 easy 3mi + Upper Body (3+ hours apart) · Wed Dec 16 Posterior Chain · Thu Dec 17 travel, rest · Fri Dec 18 easy 3mi (optional) · Dec 19 – Jan 1 off, no gym or running · Jan 2 restart at 3 runs a week, about 3mi each.
+
+| Day | Session |
+|---|---|
+| Monday | Strength: Anterior Chain |
+| Tuesday | Run — Easy 3mi → Strength: Upper Body |
+| Wednesday | Strength: Posterior Chain |
+| Thursday | Rest — travel |
+| Friday | Run — Easy 3mi (optional) |
+| Saturday | Rest |
+| Sunday | Rest |
+
+- Monday swim → anterior strength this week.
+- Tuesday run is easy 3mi with heart rate under 165; lift upper body at least 3 hours later.
+- Wednesday bike and anterior lift are off; posterior strength replaces them.
+- Thursday run is off for travel.
+- Friday bike and posterior lift are off; the easy 3mi run is optional.
+
+**Monday — Strength: Anterior Chain**
+
+- Back or goblet squat — 4 x 3–5, heavy
+- Machine shoulder press — 2 x 6–10
+- Cable or dumbbell fly — 2 x 8–12
+- Cable lateral raises — 2 x 10–12
+- Preacher or dumbbell curl — 2 x 8–12
+- Hanging knee raises — 2 x 12
+- Tibia raises — 2 x 12
+
+**Wednesday — Strength: Posterior Chain**
+
+- Romanian deadlift — 4 x 3–5, heavy
+- Lat pulldown — 2 x 8–12
+- T-bar or close grip row — 2 x 8–12
+- Rear delt fly — 2 x 10–12
+- Cable triceps extensions — 2 x 8–12
+- Standing calf raise — 3 x 6–8, heavy
+- Hyperextension or Bulgarian split squat — 2 x 8 per side
+
+---
+
+## Previous Block: Return to Running (Dec 4 – Dec 13, 2026)
 
 **The Dec 13 half marathon is dropped.** The goal now is to come back from an overuse injury without a setback. This block replaces the half-marathon block, and where the Coaching Policy or Session Library describe that build (volume targets, four run days, quality and long runs), this block takes precedence.
 
@@ -39,12 +81,6 @@ Athlete decision: half marathon dropped and the half-marathon block ended early,
 ### Adjustment note (Dec 9, 2026)
 
 Athlete decision: the Fri Dec 11 run moves to Thu Dec 10 so Friday is a lift-only day, instead of a run plus a heavy posterior lift. The Thu run is skipped if the arch is sore on waking. Run distances stay at 3mi and 3.5mi.
-
----
-
-## Travel week (Dec 14 – Jan 1)
-
-Mon Dec 14 Anterior Chain · Tue Dec 15 easy 3mi + Upper Body (3+ hours apart) · Wed Dec 16 Posterior Chain · Thu Dec 17 travel, rest · Fri Dec 18 easy 3mi (optional) · Dec 19 – Jan 1 off, no gym or running · Jan 2 restart at 3 runs a week, about 3mi each.
 
 ---
 
