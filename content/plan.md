@@ -30,7 +30,7 @@ A date listed here overrides the weekly template.
 |---|---|
 | Dec 16 | Strength: Posterior Chain |
 | Dec 17 | Rest |
-| Dec 18 | Run: Quality 3mi (optional) |
+| Dec 18 | Run: Easy 3mi (optional) |
 | Dec 19 – Jan 1 | Off |
 | Jan 2 | Run: Easy 3mi |
 | Jan 3 | Rest |
@@ -67,7 +67,7 @@ Date and Distance are the long run. Quality and Easy are the Tuesday and Thursda
 | 7 | Feb 20 | 3.1 | 2.5 | 2.5 | 8 | Race: NYRR BK 5K |
 
 **Run: Quality** — 10min easy before and after. Z3 is 166–180bpm, Z4 is 181–192bpm
-- Week 1: 10min continuous in Z3 (also the Dec 18 session)
+- Week 1: 10min continuous in Z3
 - Week 2: 15min continuous in Z3
 - Week 3: 20min continuous in Z3
 - Week 4: easy run with 4 x 20sec relaxed strides
