@@ -60,9 +60,13 @@ Load-bearing shapes, all of which fail silently:
 - Weekly template: `Day` / `Session`. Mobility: `Session` / `Duration` / `Focus`.
   The template is also the Now tab's weekday strip, one cell per row in table
   order, each coloured by its session's discipline.
+- Dated sessions (optional): `Date` / `Session`. A row overrides the weekly template
+  on that day; `Date` is one day or a range (`Dec 19 – Jan 1`). Delete rows once past.
 - Dates are `Sep 6` — no year, no weekday, no ISO — in ascending order.
-- Session details are `**Weekday — Title**` paragraphs, colon **outside** the
-  bold, followed immediately by a `-` list. A colon inside the bold makes it a
+- Session details are `**Title**` paragraphs (`**Run: Easy** — ...`), followed
+  immediately by a `-` list. The session in the template or dated table must start
+  with that title. `**Weekday — Title**` still works and wins for its weekday. Keep
+  any trailing colon **outside** the bold. A colon inside the bold makes it a
   callout and it disappears from the Now tab.
 - A new discipline needs an entry in `src/plan.js`'s `FAMILIES` / `QUALIFIERS`,
   or it gets no mobility pairing — and, now, no colour: the discipline hues are

@@ -49,6 +49,8 @@ export const tableRows = table => table.rows.map((row, index) => ({ index, cells
 
 /* ---- The long-run progression ---- */
 
+const UPCOMING_DAYS = 60;
+
 // The progression lists month/day only. Try this year and last, and keep
 // whichever assignment sits closest to today — so the app reads correctly in
 // the middle of a block and doesn't invent a future one after the race.
@@ -60,7 +62,8 @@ export function datedRows(table, now = new Date()) {
   const today = midnight(now);
 
   let best = null;
-  for (const base of [today.getFullYear() - 1, today.getFullYear()]) {
+  const year0 = today.getFullYear();
+  for (const base of [year0 - 1, year0, year0 + 1]) {
     let year = base;
     let previous = null;
     const dated = [];
@@ -78,6 +81,9 @@ export function datedRows(table, now = new Date()) {
     if (!dated.length) continue;
 
     const first = dated[0].date, last = dated[dated.length - 1].date;
+    // Next year counts only when the block is about to start (a January block
+    // read in December). Otherwise a finished block would come back a year on.
+    if (base > year0 && first - today > UPCOMING_DAYS * DAY) continue;
     const distance = today < first ? first - today : (today > last ? today - last : 0);
     if (!best || distance < best.distance) best = { dated, distance };
   }
@@ -108,6 +114,34 @@ export function currentBlockWeek(progression, headers, now = new Date()) {
   const row = currentRow(progression, headers, now);
   const value = row && parseInt(row.cells[week], 10);
   return Number.isFinite(value) ? value : null;
+}
+
+/* ---- Dated sessions ---- */
+
+// Rows of a "Date / Session" table. Each Date is one day ("Dec 16") or a range
+// ("Dec 19 – Jan 1"), and overrides the weekly template on the days it covers.
+export function datedSession(tokens, day) {
+  const table = findTable(tokens, ['date', 'session']);
+  if (!table) return null;
+  const headers = tableHeaders(table);
+  const dateCol = headers.indexOf('date');
+  const sessionCol = headers.indexOf('session');
+  const target = midnight(day);
+
+  for (const row of tableRows(table)) {
+    const [from, to] = (row.cells[dateCol] || '').split(/\s*[–—-]\s*/);
+    // The range may have started last year, so try both.
+    for (const year of [target.getFullYear() - 1, target.getFullYear()]) {
+      const start = parseMonthDay(from, year);
+      let end = to ? parseMonthDay(to, year) : start;
+      if (!start || !end) continue;
+      if (end < start) end = parseMonthDay(to, year + 1);
+      if (target >= start && target <= end) {
+        return { table, index: row.index, session: row.cells[sessionCol] || '' };
+      }
+    }
+  }
+  return null;
 }
 
 /* ---- Disciplines ---- */
@@ -196,7 +230,23 @@ export function mobilityRows(tokens) {
 // INSIDE the bold makes it a callout instead, which is why callouts are a
 // separate token type by the time this runs and are skipped here.
 export function sessionDetails(tokens, weekday) {
-  const prefix = new RegExp('^' + weekday + '\\s*[—–-]\\s*', 'i');
+  return detailsMatching(tokens, new RegExp('^' + weekday + '\\s*[—–-]\\s*', 'i'));
+}
+
+// The same lookup by session title, for a library that names no weekdays. Each
+// side of an arrow is looked up on its own, and the library title has to start
+// the session's text: "Run: Easy 3mi (optional)" finds "Run: Easy".
+export function libraryDetails(tokens, session) {
+  const library = detailsMatching(tokens, /^(?=\S)/)
+    .filter(e => e.family && e.list && /^\w+:\s/.test(e.title));
+  return String(session).split('→').flatMap(part => {
+    const text = part.trim().toLowerCase();
+    const hit = library.find(e => text.startsWith(e.title.toLowerCase()));
+    return hit ? [hit] : [];
+  });
+}
+
+function detailsMatching(tokens, prefix) {
   const entries = [];
 
   tokens.forEach((token, i) => {

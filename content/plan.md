@@ -2,85 +2,78 @@
 
 ## Athlete Snapshot
 
-- FTP 182W · Run VO2max 52 · Lactate threshold HR 184bpm
-- Garmin race predictions (Oct 11): 5K 22:12 · 10K 48:04 · Half 1:50:15
-- Longest run this year: 9.0mi (Oct 17) · Fastest mile: 7:59 at 173bpm
+- FTP 182W (Aug 2) · Run VO2max 52 · Lactate threshold HR 184bpm
+- Garmin race predictions (Dec 16): 5K 22:42 · 10K 49:38 · Half 1:52:29
+- Longest run this year: 9.0mi (Oct 17) · Longest in the last 30 days: 4.25mi
 - Garmin data starts early August 2026 — earlier training was on an Apple Watch, so trends crossing that boundary undercount
 
 ---
 
-## Current Block: Travel Week (Dec 14 – Jan 1)
+## Current Block: Build to the Feb 20 5K (Dec 16 – Feb 20)
 
-Mon Dec 14 Anterior Chain · Tue Dec 15 easy 3mi + Upper Body (3+ hours apart) · Wed Dec 16 Posterior Chain · Thu Dec 17 travel, rest · Fri Dec 18 easy 3mi (optional) · Dec 19 – Jan 1 off, no gym or running · Jan 2 restart at 3 runs a week, about 3mi each.
-
-| Day | Session |
-|---|---|
-| Monday | Strength: Anterior Chain |
-| Tuesday | Run — Easy 3mi → Strength: Upper Body |
-| Wednesday | Strength: Posterior Chain |
-| Thursday | Rest — travel |
-| Friday | Run — Easy 3mi (optional) |
-| Saturday | Rest |
-| Sunday | Rest |
-
-- Monday swim → anterior strength this week.
-- Tuesday run is easy 3mi with heart rate under 165; lift upper body at least 3 hours later.
-- Wednesday bike and anterior lift are off; posterior strength replaces them.
-- Thursday run is off for travel.
-- Friday bike and posterior lift are off; the easy 3mi run is optional.
-
-**Monday — Strength: Anterior Chain**
-
-- Back or goblet squat — 4 x 3–5, heavy
-- Machine shoulder press — 2 x 6–10
-- Cable or dumbbell fly — 2 x 8–12
-- Cable lateral raises — 2 x 10–12
-- Preacher or dumbbell curl — 2 x 8–12
-- Hanging knee raises — 2 x 12
-- Tibia raises — 2 x 12
-
-**Wednesday — Strength: Posterior Chain**
-
-- Romanian deadlift — 4 x 3–5, heavy
-- Lat pulldown — 2 x 8–12
-- T-bar or close grip row — 2 x 8–12
-- Rear delt fly — 2 x 10–12
-- Cable triceps extensions — 2 x 8–12
-- Standing calf raise — 3 x 6–8, heavy
-- Hyperextension or Bulgarian split squat — 2 x 8 per side
-
----
-
-## Previous Block: Return to Running (Dec 4 – Dec 13, 2026)
-
-**The Dec 13 half marathon is dropped.** The goal now is to come back from an overuse injury without a setback. This block replaces the half-marathon block, and where the Coaching Policy or Session Library describe that build (volume targets, four run days, quality and long runs), this block takes precedence.
+The goal is to bring hard running back, one session a week, and race the Feb 20 5K hard without a setback from the recent overuse injury. **Where the Coaching Policy disagrees with this block, this block wins.**
 
 ### Rules
 
 - At most 3 runs a week, never on consecutive days
-- All runs easy: heart rate under 165bpm, no goal-pace or interval work for the first 2–3 weeks
-- Build distance gradually; hold or drop back if anything hurts
-- Skip a run if pain from the previous one has not fully cleared
+- One hard run a week, on Tuesday. The other two stay easy: average heart rate 165bpm or under
+- The hard run becomes an easy run if the arch is sore that morning or was sore after the last run
+- The planned distance is a cap, not a minimum
+- Hold or drop back if anything hurts; skip a run if pain from the previous one has not fully cleared
+- Start the planned workout on the watch, so the distance and heart rate alerts are on
 
-### Schedule
+### Dated Sessions
+
+A date listed here overrides the weekly template.
 
 | Date | Session |
 |---|---|
-| Fri Dec 4 | Easy run — done: 4.25mi, 11:08/mi, average HR 157 |
-| Sat Dec 5 | Rest |
-| Sun Dec 6 | Rest |
-| Tue Dec 8 | Easy run 3mi — done: 4.24mi, 9:40/mi, average HR 152 |
-| Thu Dec 10 | Easy run 3mi (moved from Fri Dec 11) |
-| Fri Dec 11 | Strength: Posterior Chain (no run) |
-| Sun Dec 13 | Easy run 3.5mi |
+| Dec 16 | Strength: Posterior Chain |
+| Dec 17 | Rest |
+| Dec 18 | Run: Quality 3mi (optional) |
+| Dec 19 – Jan 1 | Off |
+| Jan 2 | Run: Easy 3mi |
+| Jan 3 | Rest |
+| Feb 19 | Rest |
+| Feb 20 | Run: NYRR BK 5K, race effort |
 
-### Adjustment note (Dec 4, 2026)
+### Weekly Template (from Jan 4)
 
-Athlete decision: half marathon dropped and the half-marathon block ended early, returning from an overuse injury. The Sun Dec 6 run is now rest (athlete unavailable).
+| Day | Session |
+|---|---|
+| Monday | Strength: Upper Body (optional) |
+| Tuesday | Run: Quality |
+| Wednesday | Strength: Anterior Chain |
+| Thursday | Run: Easy |
+| Friday | Strength: Posterior Chain |
+| Saturday | Rest |
+| Sunday | Run: Long |
 
-### Adjustment note (Dec 9, 2026)
+- **Core week:** 3 runs and 2 lifts. This is the week to judge against
+- **Optional:** the upper lift, and an easy bike or swim on Saturday. Skipping them is not a missed session
 
-Athlete decision: the Fri Dec 11 run moves to Thu Dec 10 so Friday is a lift-only day, instead of a run plus a heavy posterior lift. The Thu run is skipped if the arch is sore on waking. Run distances stay at 3mi and 3.5mi.
+### Run Progression
+
+Date and Distance are the long run. Quality and Easy are the Tuesday and Thursday runs, warmup and cooldown included.
+
+| Week | Date | Distance | Quality | Easy | Week total | Note |
+|---|---|---|---|---|---|---|
+| 1 | Jan 10 | 3 | 3 | 3 | 9 | Restart |
+| 2 | Jan 17 | 3.5 | 3.5 | 3 | 10 | |
+| 3 | Jan 24 | 4 | 4 | 3 | 11 | |
+| 4 | Jan 31 | 3 | 2 | 2 | 7 | Cutback week |
+| 5 | Feb 7 | 4.5 | 4 | 3 | 11.5 | |
+| 6 | Feb 14 | 5 | 4 | 3 | 12 | Longest run |
+| 7 | Feb 20 | 3.1 | 2.5 | 2.5 | 8 | Race: NYRR BK 5K |
+
+**Run: Quality** — 10min easy before and after. Z3 is 166–180bpm, Z4 is 181–192bpm
+- Week 1: 10min continuous in Z3 (also the Dec 18 session)
+- Week 2: 15min continuous in Z3
+- Week 3: 20min continuous in Z3
+- Week 4: easy run with 4 x 20sec relaxed strides
+- Week 5: 3 x 5min in Z4 with 2min jog
+- Week 6: 5 x 2min at 5K effort, about 7:20/mi, with 2min jog
+- Week 7: 3 x 1min at 5K effort with 2min jog
 
 ---
 
@@ -88,16 +81,11 @@ Athlete decision: the Fri Dec 11 run moves to Thu Dec 10 so Friday is a lift-onl
 
 Goal: 9 qualifying NYRR races plus 1 volunteer shift in calendar 2027, for guaranteed entry to the 2028 NYC Marathon.
 
-- **Dec 14 – Jan 2027:** 3 runs a week, building gradually to about 12–15mi a week with a long run of 6–7mi. Keep strength; add bike and swim back gently
-- **Feb onward:** a 4th run day only if pain-free
+- **After Feb 20:** build toward 12–15mi a week with a long run of 6–7mi. Add a 4th run day only if pain-free
 - **Racing:** most of the nine are easy training runs; pick 2–3 to run hard. Favor 5Ks and 10Ks early
 
-| Date | Event | Notes |
+| Event date | Event | Notes |
 |---|---|---|
-| Sat Feb 20, 2027 | NYRR BK 5K (Prospect Park) | 9+1 race 1 of 9; easy to steady |
-| March 2027 | NYC Half | Tentative — depends on getting a charity entry |
+| Sat Feb 20, 2027 | NYRR BK 5K (Prospect Park) | 9+1 race 1 of 9; one of the 2–3 to run hard |
+| March 2027 | NYC Half | Tentative — depends on getting a charity entry, and on the long run being ready |
 | TBD | 9+1 volunteer shift | Book early |
-
-### Adjustment note (Dec 4, 2026 — 9+1)
-
-Athlete decision: joined the 2027 9+1 program and moved the first marathon from fall 2027 to NYC 2028.

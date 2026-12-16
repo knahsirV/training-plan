@@ -109,9 +109,15 @@ test('session paragraphs keep the colon OUTSIDE the bold', () => {
     'these read as sessions but parse as callouts, so the Now tab drops them');
 });
 
-test('at least one weekday still resolves to a session with details', () => {
+test('every training day in the template resolves to a session with details', () => {
   const tokens = allTokens();
-  const found = ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday']
-    .filter(day => plan.sessionDetails(tokens, day).length);
-  assert.ok(found.length > 0, 'no weekday paragraph parsed as a session');
+  const table = plan.findTable(tokens, ['day', 'session']);
+  const headers = table.header.map(h => cellText(h).toLowerCase());
+  for (const row of table.rows) {
+    const day = cellText(row[headers.indexOf('day')]);
+    const session = cellText(row[headers.indexOf('session')]);
+    if (!plan.primaryFamily(session)) continue;
+    assert.ok(plan.sessionDetails(tokens, day).length || plan.libraryDetails(tokens, session).length,
+      `${day}: "${session}" has no details`);
+  }
 });

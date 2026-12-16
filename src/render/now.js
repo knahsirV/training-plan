@@ -11,10 +11,11 @@ import { plainText, tableHeaders } from '../markdown.js';
 import {
   DAY, midnight, findTable, tableRows, datedRows, isRaceRow, currentRow,
   currentBlockWeek, familyOf, primaryFamily, matchMobility, mobilityRows,
-  sessionDetails, scopedList, blockScope, listItemTexts
+  sessionDetails, libraryDetails, datedSession, scopedList, blockScope, listItemTexts
 } from '../plan.js';
 import { el, inlineToNodes, inlineInto } from './dom.js';
 
+const WEEK = ['monday', 'tuesday', 'wednesday', 'thursday', 'friday', 'saturday', 'sunday'];
 const RING_R = 46;
 const RING_C = 2 * Math.PI * RING_R;
 
@@ -66,7 +67,7 @@ function ring(spec) {
 // one and a nearly full one is taper. Either is dropped on its own if the
 // column behind it is missing.
 function nowRings(ctx) {
-  const { progression, headers, table, marks, now } = ctx;
+  const { progression, headers, table, marks, now, started } = ctx;
   if (!progression.length) return null;
 
   const today = midnight(now);
@@ -99,7 +100,7 @@ function nowRings(ctx) {
     ? progression.map(r => parseInt(r.cells[weekCol], 10)).filter(Number.isFinite)
     : [];
 
-  if (Number.isFinite(week) && weeks.length) {
+  if (started && Number.isFinite(week) && weeks.length) {
     const total = Math.max.apply(null, weeks);
     // The Note column already says "cutback week" or "peak long run" when the
     // week has a character worth naming. Anything longer is a sentence.
@@ -120,7 +121,8 @@ function nowRings(ctx) {
 // week so the whole build reads at a glance. Prefers Week total — the number
 // that predicts the finish — and falls back to the long run when it is absent.
 function volumeCard(ctx) {
-  const { progression, headers, now } = ctx;
+  const { progression, headers, now, started } = ctx;
+  if (!started) return null;
   const weekTotal = headers.indexOf('week total');
   const col = weekTotal > -1 ? weekTotal : headers.indexOf('distance');
   if (col < 0) return null;
@@ -169,7 +171,7 @@ function volumeCard(ctx) {
 // One cell per row of the weekly template, coloured by the session's discipline
 // and marking today.
 function weekdayStrip(ctx) {
-  const { template, weekday } = ctx;
+  const { tokens, template, weekday, now } = ctx;
   if (!template) return null;
 
   const headers = tableHeaders(template);
@@ -181,7 +183,12 @@ function weekdayStrip(ctx) {
     const day = row.cells[dayCol] || '';
     if (!day) return;
 
-    const session = row.cells[sessionCol] || '';
+    // The strip is this calendar week, so a dated session shows on its own day.
+    const at = WEEK.indexOf(day.toLowerCase());
+    const date = midnight(now);
+    date.setDate(date.getDate() - (date.getDay() + 6) % 7 + at);
+    const dated = at > -1 ? datedSession(tokens, date) : null;
+    const session = dated ? dated.session : row.cells[sessionCol] || '';
     const cell = el('div', 'day');
     const family = primaryFamily(session);
     if (family) cell.dataset.family = family;
@@ -218,7 +225,7 @@ function nextLongRun(ctx) {
   if (week > -1 && next.cells[week] && next.cells[week] !== '—') parts.push('Week ' + next.cells[week]);
   if (date > -1) parts.push(next.cells[date]);
   if (total > -1 && next.cells[total] && next.cells[total] !== '—') {
-    parts.push(next.cells[total] + ' mi this week');
+    parts.push(next.cells[total] + (ctx.started ? ' mi this week' : ' mi that week'));
   }
   const line = el('div', 'now-line');
   line.appendChild(el('span', 'now-strong', distance > -1 ? next.cells[distance] + ' mi' : '—'));
@@ -266,11 +273,23 @@ function disclosure(title, meta, tag, family) {
 // Neither is interpreted, and the block bullet is read from the document rather
 // than a list kept here, so it re-derives itself whenever the plan is rewritten.
 function todaySession(ctx) {
-  const { tokens, template, marks, weekday, blockWeek } = ctx;
+  const { tokens, template, marks, weekday, blockWeek, now } = ctx;
   const block = nowBlock('Today · ' + weekday, null);
   let found = false;
+  let planned = '';
 
-  if (template) {
+  const dated = datedSession(tokens, now);
+  if (dated) {
+    mark(marks, dated.table, dated.index, 'is-today');
+    planned = dated.session;
+    const family = primaryFamily(planned);
+    if (family) block.dataset.family = family;
+    const line = el('div', 'now-line');
+    line.appendChild(el('span', 'now-strong', planned || '—'));
+    block.appendChild(line);
+    block.appendChild(el('div', 'now-source-line', 'Dated Sessions'));
+    found = true;
+  } else if (template) {
     const headers = tableHeaders(template);
     const dayCol = headers.indexOf('day');
     const sessionCol = headers.indexOf('session');
@@ -279,6 +298,7 @@ function todaySession(ctx) {
     if (row) {
       mark(marks, template, row.index, 'is-today');
       const session = row.cells[sessionCol] || '';
+      planned = session;
       // The card wears today's discipline on its top edge.
       const family = primaryFamily(session);
       if (family) block.dataset.family = family;
@@ -292,7 +312,8 @@ function todaySession(ctx) {
 
   // "Wednesday bike intervals → Easy Spin (Zone 2)." — the arrow separates what
   // the template says from what the block replaces it with.
-  const adjustments = listItemTexts(blockScope(tokens))
+  // They amend the template, so a dated session has none.
+  const adjustments = dated ? [] : listItemTexts(blockScope(tokens))
     .filter(text => new RegExp('^' + weekday + '\\b', 'i').test(text))
     .map(text => {
       const arrow = text.indexOf('→');
@@ -317,7 +338,11 @@ function todaySession(ctx) {
   const mobility = mobilityRows(tokens);
   const matched = [];
 
-  sessionDetails(tokens, weekday).forEach(entry => {
+  // Weekday-led details describe the template day; otherwise the planned session
+  // is looked up in the library by name.
+  const byDay = dated ? [] : sessionDetails(tokens, weekday);
+  const entries = byDay.length ? byDay : libraryDetails(tokens, planned);
+  entries.forEach(entry => {
     // A block adjustment on this discipline replaces the template's session, so
     // its mobility comes from what the arrow points at, not from the template.
     const adjustment = entry.family
@@ -387,7 +412,13 @@ export function buildNowPanel(tokens, marks, now = new Date()) {
   // came up empty with nothing to indicate why.
   const weekday = now.toLocaleDateString('en-US', { weekday: 'long' });
 
+  // Week one is the seven days ending on the first row. Before that there is no
+  // "this week" to show.
+  const started = progression.length > 0 &&
+    Math.round((progression[0].date - midnight(now)) / DAY) < 7;
+
   const ctx = {
+    started,
     tokens, marks, now, weekday, table, template, progression, headers,
     blockWeek: progression.length ? currentBlockWeek(progression, headers, now) : null
   };
