@@ -19,6 +19,7 @@ Tests are `node --test test/` (Node's own runner; nothing to install).
 | `vendor/marked.esm.js` | The markdown parser, vendored and pinned. Committed, not installed. |
 | `test/` | `node --test test/`. Golden files lock how the real content parses. |
 | `manifest.json` / `service-worker.js` | PWA install + offline cache. |
+| `page/` | Source of the "Training today" claude.ai artifact. Not part of the PWA; imports its parser from `src/`. See `page/README.md`. |
 | `icons/` | `icon-source.png` is the artwork; the shipped PNGs are derived from it. |
 
 ## Editing the plan
