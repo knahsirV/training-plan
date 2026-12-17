@@ -10,6 +10,6 @@ What's left:
 - `index.html`: a retirement notice.
 - `service-worker.js`: replaces the old offline worker on installed copies,
   clears their cache and unregisters itself.
-- `content/`: the plan as it stood at the move. It is no longer updated.
 
-The app's code is in the git history before the retirement commit.
+The app's code and the plan's content are in the git history before the
+retirement commits.
